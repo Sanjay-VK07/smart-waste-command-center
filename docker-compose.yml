@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  pathway:
+    image: pathwaycom/pathway:latest
+    container_name: smartwaste-pathway
+    volumes:
+      - .:/app
+    working_dir: /app
+    command: python backend/main.py

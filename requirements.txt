@@ -1,0 +1,8 @@
+pathway
+streamlit
+pandas
+numpy
+faker
+python-dotenv
+openai
+pydeck
